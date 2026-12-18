@@ -1590,6 +1590,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@fastn-ai/embed@npm:^0.10.0":
+  version: 0.10.0
+  resolution: "@fastn-ai/embed@npm:0.10.0"
+  peerDependencies:
+    react: ^17 || ^18 || ^19
+    react-dom: ^17 || ^18 || ^19
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-dom:
+      optional: true
+  bin:
+    fastn-embed: dist/doctor.js
+  checksum: 10c0/ce423323b683636e01742a7d523f1dddf9295906213391b49eaa10a8fba72abbbc8b1659703cd95ddf5c4ab10a9a2af0db1b7654c74c18351955cd1f1680ca31
+  languageName: node
+  linkType: hard
+
 "@floating-ui/core@npm:^1.7.3":
   version: 1.7.3
   resolution: "@floating-ui/core@npm:1.7.3"
@@ -12948,11 +12965,15 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "medusa-starter-default@workspace:."
   dependencies:
+    "@fastn-ai/embed": "npm:^0.10.0"
     "@medusajs/admin-sdk": "npm:2.18.0"
     "@medusajs/cli": "npm:2.18.0"
     "@medusajs/framework": "npm:2.18.0"
+    "@medusajs/icons": "npm:2.18.0"
+    "@medusajs/js-sdk": "npm:2.18.0"
     "@medusajs/medusa": "npm:2.18.0"
     "@medusajs/test-utils": "npm:2.18.0"
+    "@medusajs/ui": "npm:4.2.0"
     "@swc/core": "npm:^1.7.28"
     "@swc/jest": "npm:^0.2.36"
     "@types/jest": "npm:^29.5.13"
